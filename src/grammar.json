@@ -18374,8 +18374,8 @@
       "type": "CHOICE",
       "members": [
         {
-          "type": "PREC_LEFT",
-          "value": 1,
+          "type": "PREC_RIGHT",
+          "value": 8,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18399,8 +18399,8 @@
           }
         },
         {
-          "type": "PREC_LEFT",
-          "value": 1,
+          "type": "PREC_RIGHT",
+          "value": 8,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18424,8 +18424,8 @@
           }
         },
         {
-          "type": "PREC_LEFT",
-          "value": 1,
+          "type": "PREC_RIGHT",
+          "value": 8,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18449,8 +18449,8 @@
           }
         },
         {
-          "type": "PREC_LEFT",
-          "value": 1,
+          "type": "PREC_RIGHT",
+          "value": 8,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18474,8 +18474,8 @@
           }
         },
         {
-          "type": "PREC_LEFT",
-          "value": 1,
+          "type": "PREC_RIGHT",
+          "value": 8,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18499,8 +18499,8 @@
           }
         },
         {
-          "type": "PREC_LEFT",
-          "value": 1,
+          "type": "PREC_RIGHT",
+          "value": 8,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18524,8 +18524,8 @@
           }
         },
         {
-          "type": "PREC_LEFT",
-          "value": 7,
+          "type": "PREC_RIGHT",
+          "value": 2,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18555,7 +18555,7 @@
       "members": [
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18588,7 +18588,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18621,7 +18621,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18654,7 +18654,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18687,7 +18687,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18720,7 +18720,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18753,7 +18753,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18786,7 +18786,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18819,7 +18819,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18852,7 +18852,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18885,7 +18885,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 2,
+          "value": 7,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18918,7 +18918,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 3,
+          "value": 6,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18951,7 +18951,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 3,
+          "value": 6,
           "content": {
             "type": "SEQ",
             "members": [
@@ -18984,7 +18984,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 3,
+          "value": 6,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19017,7 +19017,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 3,
+          "value": 6,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19050,7 +19050,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 4,
+          "value": 5,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19083,7 +19083,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 4,
+          "value": 5,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19116,7 +19116,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 4,
+          "value": 5,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19149,7 +19149,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 4,
+          "value": 5,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19182,7 +19182,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 4,
+          "value": 5,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19215,7 +19215,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 4,
+          "value": 5,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19248,7 +19248,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 5,
+          "value": 4,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19281,7 +19281,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 5,
+          "value": 4,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19314,7 +19314,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 6,
+          "value": 3,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19347,7 +19347,7 @@
         },
         {
           "type": "PREC_LEFT",
-          "value": 6,
+          "value": 3,
           "content": {
             "type": "SEQ",
             "members": [
@@ -19385,7 +19385,7 @@
       "members": [
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "group_expression"
@@ -19393,7 +19393,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "pseudo_var"
@@ -19401,7 +19401,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "_pseudo_func"
@@ -19409,7 +19409,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "symbol"
@@ -19417,7 +19417,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "number"
@@ -19425,7 +19425,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "string"
@@ -19433,7 +19433,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "char"
@@ -19441,7 +19441,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "member"
@@ -19449,7 +19449,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "macro_call"
@@ -19457,7 +19457,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "local_label_literal"
@@ -19465,7 +19465,7 @@
         },
         {
           "type": "PREC",
-          "value": 8,
+          "value": 1,
           "content": {
             "type": "SYMBOL",
             "name": "unnamed_label_literal"
